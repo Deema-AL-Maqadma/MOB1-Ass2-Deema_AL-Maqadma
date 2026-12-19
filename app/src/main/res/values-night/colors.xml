@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00574B</color>
+    <color name="primary_dark">#002F24</color>
+    <color name="accent">#FF4081</color>
+
+    <color name="screen_bg">#121212</color>
+    <color name="text_code_name">#FFFFFF</color>
+    <color name="text_version_number">#B0B0B0</color>
+
+    <!-- ألوان الصفوف المتناوبة في الوضع المظلم -->
+    <color name="card_even">#1E1E1E</color>
+    <color name="card_odd">#1B2E24</color>
+
+    <color name="btn_sort_bg">#3DDC84</color>
+    <color name="btn_sort_text">#073042</color>
+</resources>

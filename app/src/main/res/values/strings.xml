@@ -1,3 +1,6 @@
 <resources>
-    <string name="app_name">MOB1-Ass2-Deema_AL-Maqadma</string>
+    <string name="app_name">Android Versions</string>
+    <string name="sort_alphabetical">Sort (A - Z)</string>
+    <string name="sort_default">Sort (Release Order)</string>
+    <string name="android_releases">Android Releases</string>
 </resources>

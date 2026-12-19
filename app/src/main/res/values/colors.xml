@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#008577</color>
+    <color name="primary_dark">#00574B</color>
+    <color name="accent">#D81B60</color>
+
+    <!-- ألوان الخلفيات والنصوص -->
+    <color name="screen_bg">#F5F5F7</color>
+    <color name="text_code_name">#212121</color>
+    <color name="text_version_number">#757575</color>
+
+    <!-- ألوان الصفوف المتناوبة (Alternate Row Colors) -->
+    <color name="card_even">#FFFFFF</color>       <!-- الصفوف الزوجية: أبيض ناصع -->
+    <color name="card_odd">#E8F5E9</color>        <!-- الصفوف الفردية: أخضر أندرويد هادئ جداً -->
+
+    <!-- زر الترتيب -->
+    <color name="btn_sort_bg">#3DDC84</color>
+    <color name="btn_sort_text">#073042</color>
 </resources>
