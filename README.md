@@ -15,15 +15,12 @@
 
 ## 📱 Visual Showcase & Previews
 
+
 ### ☀️ Light Mode vs 🌙 Dark Mode
-| Light Theme (Alternating Rows) | Dark Theme (Alternating Rows) |
-| :---: | :---: |
-| <img src="Deema_AlMaqadma_Screenshot_Light.jpeg" width="320" alt="Light Mode" /> | <img src="Deema_AlMaqadma_Screenshot_Dark.png" width="320" alt="Dark Mode" /> |
+<img src="mockup_android_versions_dual.jpeg" alt="Landscape Orientation" />
 
 ### 🔄 Responsive Orientation & Dynamic Sorting
-| Landscape Orientation (Auto-Adapted) | Alphabetical Sorting (A - Z) + Toast Feedback |
-| :---: | :---: |
-| <img src="Deema_AlMaqadma_Screenshot_Landscape.png" width="480" alt="Landscape Orientation" /> | <img src="Deema_AlMaqadma_Screenshot_Sorted.jpeg" width="320" alt="Sorted List" /> |
+<img src="mockup_android_versions_land.jpeg" alt="Light Mode" />
 
 ---
 
